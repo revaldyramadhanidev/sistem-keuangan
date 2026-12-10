@@ -1,0 +1,86 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+    background-color: #f4f6f9;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* =========================
+   NAVBAR ADMIN
+========================= */
+.admin-navbar {
+    background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+    padding: 10px 0;
+}
+
+.admin-navbar .navbar-brand {
+    font-weight: 700;
+    color: #fff;
+}
+
+.admin-navbar .brand-text {
+    color: #fff;
+    letter-spacing: .3px;
+}
+
+.admin-badge {
+    background: #fff;
+    color: #0d6efd;
+    font-size: .7rem;
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+
+/* MENU */
+.admin-navbar .nav-link {
+    color: rgba(255,255,255,0.9);
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: all .2s ease;
+}
+
+.admin-navbar .nav-link:hover {
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+}
+
+.admin-navbar .nav-link.active {
+    background: rgba(255,255,255,0.25);
+    font-weight: 600;
+}
+
+/* ADMIN INFO */
+.admin-info {
+    color: #fff;
+}
+
+.admin-info .text-muted {
+    color: rgba(255,255,255,0.75) !important;
+}
+
+/* =========================
+   CARD DASHBOARD
+========================= */
+.card {
+    border: none;
+    border-radius: 14px;
+}
+
+.card h6 {
+    font-size: .85rem;
+    opacity: .9;
+}
+
+.card h4 {
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn {
+    border-radius: 10px;
+    padding: 8px 16px;
+}

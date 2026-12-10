@@ -1,0 +1,22 @@
+# Konfigurasi lokal
+.env
+.env.*
+config/database.php
+
+# Database dan backup
+*.sql
+*.sql.zip
+*.bak
+
+# Dependency
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
